@@ -1,26 +1,75 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #050505;
+  --surface: #0d0d0d;
+  --surface-elevated: #141414;
+  --foreground: #ffffff;
+  --muted: #a1a1aa;
+  --border: #262626;
+  --green: #b8ff00;
+  --green-solid: #22c55e;
+  --red: #ff3b30;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --font-mono: var(--font-space-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-space-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+::selection {
+  background-color: #b8ff00;
+  color: #050505;
+}
+
+/* Crisp 2D flat studio panels (Higgsfield-inspired) */
+.panel-2d {
+  background-color: #0d0d0d;
+  border: 1.5px solid #262626;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.panel-2d-hover:hover {
+  border-color: #b8ff00;
+  transform: translateY(-2px);
+}
+
+.panel-2d-white {
+  background-color: #ffffff;
+  color: #050505;
+  border: 2px solid #050505;
+}
+
+.bg-2d-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
 }
