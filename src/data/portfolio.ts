@@ -257,14 +257,20 @@ export const seoPortfolioData = {
     },
   ] satisfies Testimonial[],
   contact: {
-    email: "tanzeel@mughalseo.com",
+    email: "tanzeelmughal504@gmail.com",
     headline: "Want to see what's holding your organic traffic back?",
     subtext:
       "Send me your website URL and your main growth goal. I'll review your search footprint and reply within 24 hours with 3 actionable quick wins.",
   },
   socials: [
-    { label: "LinkedIn", handle: "/in/tanzeel-mughal", href: "https://linkedin.com" },
-    { label: "X / Twitter", handle: "@tanzeelmughal_seo", href: "https://x.com" },
-    { label: "Email", handle: "tanzeel@mughalseo.com", href: "mailto:tanzeel@mughalseo.com" },
+    { label: "Email", handle: "tanzeelmughal504@gmail.com", href: "mailto:tanzeelmughal504@gmail.com" },
+    { label: "X / Twitter", handle: "@MrTanzeelMughal", href: "https://x.com/MrTanzeelMughal" },
+    { label: "Instagram", handle: "@mr.tm.pk", href: "https://www.instagram.com/mr.tm.pk/" },
+    { label: "Facebook", handle: "/Mrtmpk1", href: "https://www.facebook.com/Mrtmpk1/" },
+    { label: "YouTube", handle: "@MrTM_1", href: "https://www.youtube.com/@MrTM_1" },
+    { label: "Threads", handle: "@mr.tm.pk", href: "https://www.threads.com/@mr.tm.pk" },
+    { label: "TikTok", handle: "@mr.tm.pk", href: "https://www.tiktok.com/@mr.tm.pk" },
+    { label: "Pinterest", handle: "/Mr_Tm_Pk", href: "https://www.pinterest.com/Mr_Tm_Pk/" },
+    { label: "Snapchat", handle: "mrtanzeelmughal", href: "https://www.snapchat.com/add/mrtanzeelmughal" },
   ],
 };

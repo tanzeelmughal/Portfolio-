@@ -44,6 +44,9 @@ export default function RootLayout({
     jobTitle: seoPortfolioData.role,
     description: seoPortfolioData.tagline,
     email: `mailto:${seoPortfolioData.contact.email}`,
+    sameAs: seoPortfolioData.socials
+      .filter((s) => s.href.startsWith("http"))
+      .map((s) => s.href),
     knowsAbout: [
       "Technical SEO",
       "Content Strategy",

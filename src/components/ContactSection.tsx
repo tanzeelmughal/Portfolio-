@@ -116,7 +116,7 @@ export function ContactSection() {
             </div>
           </div>
 
-          <div className="space-y-3">
+          <div className="grid gap-3 sm:grid-cols-2">
             {seoPortfolioData.socials.map((social) => (
               <a
                 key={social.label}
@@ -125,13 +125,13 @@ export function ContactSection() {
                 rel={
                   social.label === "Email" ? undefined : "noopener noreferrer"
                 }
-                className="panel-2d panel-2d-hover flex items-center justify-between p-4"
+                className="panel-2d panel-2d-hover flex min-w-0 items-center justify-between gap-2 p-4"
               >
-                <div>
+                <div className="min-w-0">
                   <div className="font-mono text-xs font-bold uppercase tracking-wider text-white">
                     {social.label}
                   </div>
-                  <div className="font-mono text-xs text-zinc-400">
+                  <div className="truncate font-mono text-xs text-zinc-400">
                     {social.handle}
                   </div>
                 </div>

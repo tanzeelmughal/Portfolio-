@@ -1,6 +1,7 @@
 import { AboutTestimonialsSection } from "@/components/AboutTestimonialsSection";
 import { CaseStudiesSection } from "@/components/CaseStudiesSection";
 import { ContactSection } from "@/components/ContactSection";
+import { CustomCursor } from "@/components/CustomCursor";
 import { Footer } from "@/components/Footer";
 import { HeroSection } from "@/components/HeroSection";
 import { MouseTracker } from "@/components/MouseTracker";
@@ -30,6 +31,9 @@ export default function Home() {
       </main>
 
       <Footer />
+
+      {/* Green cursor + red trail, on top of everything */}
+      <CustomCursor />
     </div>
   );
 }

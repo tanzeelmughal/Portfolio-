@@ -7,7 +7,7 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative border-b border-[#262626] bg-[#050505]"
+      className="relative border-b border-[#262626]"
     >
       <div className="mx-auto max-w-7xl px-4 pt-14 pb-12 sm:px-6 sm:pt-20 sm:pb-16 lg:px-8">
         {/* Top status bar */}
