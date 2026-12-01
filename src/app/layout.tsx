@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Space_Grotesk, Space_Mono } from "next/font/google";
 import "./globals.css";
 import { seoPortfolioData } from "@/data/portfolio";
+import { SITE_URL } from "@/lib/site";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -19,8 +20,14 @@ const spaceMono = Space_Mono({
   subsets: ["latin"],
 });
 
+const siteTitle = `${seoPortfolioData.name} — ${seoPortfolioData.role}`;
+
 export const metadata: Metadata = {
-  title: `${seoPortfolioData.name} — ${seoPortfolioData.role}`,
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: siteTitle,
+    template: `%s — ${seoPortfolioData.name}`,
+  },
   description: seoPortfolioData.tagline,
   keywords: [
     "SEO Specialist",
@@ -30,6 +37,22 @@ export const metadata: Metadata = {
     "SEO Consultant",
     "SEO Portfolio",
   ],
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: siteTitle,
+    description: seoPortfolioData.tagline,
+    url: SITE_URL,
+    siteName: seoPortfolioData.name,
+    type: "profile",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: seoPortfolioData.tagline,
+  },
 };
 
 export default function RootLayout({

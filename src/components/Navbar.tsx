@@ -10,6 +10,7 @@ const navItems = [
   { label: "Tools", href: "#tools" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
+  { label: "Resume", href: "/resume" },
 ];
 
 export function Navbar() {

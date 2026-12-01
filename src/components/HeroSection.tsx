@@ -61,6 +61,12 @@ export function HeroSection() {
                 >
                   Request SEO Audit
                 </a>
+                <a
+                  href="/resume"
+                  className="inline-flex items-center gap-2 border-2 border-[#262626] bg-transparent px-6 py-3.5 font-mono text-xs font-bold uppercase tracking-wider text-zinc-300 transition-colors hover:border-[#b8ff00] hover:text-[#b8ff00]"
+                >
+                  View Resume
+                </a>
               </div>
             </ScrollReveal>
           </div>
