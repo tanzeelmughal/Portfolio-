@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { seoPortfolioData } from "@/data/portfolio";
 import { ArrowUpRightIcon, CheckIcon, CopyIcon } from "./Icons";
+import { ScrollReveal } from "./ScrollReveal";
 
 const seoGoals = [
   "Full Technical SEO Audit",
@@ -78,7 +79,7 @@ export function ContactSection() {
     >
       <div className="grid gap-8 lg:grid-cols-12">
         {/* Left column */}
-        <div className="flex flex-col justify-between gap-6 lg:col-span-5">
+        <ScrollReveal className="flex flex-col justify-between gap-6 lg:col-span-5" direction="left" delay={0}>
           <div>
             <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#b8ff00]">
               05 // REQUEST AN SEO AUDIT
@@ -138,10 +139,10 @@ export function ContactSection() {
               </a>
             ))}
           </div>
-        </div>
+        </ScrollReveal>
 
         {/* Right column: SEO Audit Form */}
-        <div className="lg:col-span-7">
+        <ScrollReveal className="lg:col-span-7" direction="right" delay={120}>
           <form
             onSubmit={handleSubmit}
             className="panel-2d p-6 sm:p-8"
@@ -276,7 +277,7 @@ export function ContactSection() {
               </button>
             </div>
           </form>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );
